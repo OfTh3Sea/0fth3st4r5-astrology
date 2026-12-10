@@ -48,6 +48,32 @@ Hand-painted by me. Every painting I have made lives in the Gallery on my websit
 ![Painting 20](paintings/painting-20.jpg)
 ![Painting 21](paintings/painting-21.jpg)
 
+## Carousels
+
+I post astrology content twice a day on Instagram, and it runs on five pillars, each with its own look:
+
+**Follow the Moon** — every Moon sign change, written for your Moon sign.
+![Follow the Moon](carousels/follow-the-moon.jpg)
+[The Moon Is in Cancer](https://www.instagram.com/p/DgNg8rnj9-T/)
+
+**The rest of the sky** — transits and stations, explained in plain words.
+![The rest of the sky](carousels/rest-of-the-sky.jpg)
+[The Green Light Sky](https://www.instagram.com/p/DgVYnukjwa4/)
+
+**Holidays and seasons** — seasonal sets with real research behind them.
+![Holidays and seasons](carousels/holidays-seasons.jpg)
+[A Sagittarius Season Thanksgiving](https://www.instagram.com/p/DgOi-oyCf7A/)
+
+**Education** — the hard concepts (decans, houses, aspects) taught plainly.
+![Education](carousels/education.jpg)
+[Decans ELI5](https://www.instagram.com/p/DgtPXJLjkAL/)
+
+**Playful pop culture** — signs as recipes, cryptids, horror movie survivors.
+![Playful pop culture](carousels/playful-pop-culture.jpg)
+[How to Make a Zodiac](https://www.instagram.com/p/DgFitjljmQw/)
+
+The full archive lives on Instagram at @0fth3st4r5.
+
 ## Learn astrology with me
 
 - **Playground Cosmos** — my free astrology playground app, elsewhere in my repos: learn the sky like you're five
