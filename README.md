@@ -58,6 +58,8 @@ I post astrology content twice a day on Instagram, and it runs on five pillars, 
 
 **The rest of the sky** — transits and stations, explained in plain words.
 ![The rest of the sky](carousels/rest-of-the-sky.jpg)
+**Bonus favorite right now:** Venus in Scorpio, by Rising sign.
+![Venus in Scorpio](carousels/venus-in-scorpio.jpg)
 [The Green Light Sky](https://www.instagram.com/p/DgVYnukjwa4/)
 
 **Holidays and seasons** — seasonal sets with real research behind them.
