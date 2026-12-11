@@ -87,3 +87,8 @@ The full archive lives on Instagram at @0fth3st4r5.
 - Fiverr: https://www.fiverr.com/ofth3sea
 - Instagram: @0fth3st4r5
 - Everything else: https://linktr.ee/M3riss4
+
+## Built with
+
+Markdown, hand-painted chart artwork, and Instagram carousel sets designed in Canva-style layouts. Written and painted by Merissa Fisher, with AI assistance (Claude) for layout and production.
+
